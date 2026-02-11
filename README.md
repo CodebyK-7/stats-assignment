@@ -1,1 +1,1 @@
-# stats-assignment
+# stats basics-assignment
